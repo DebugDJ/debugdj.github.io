@@ -27,28 +27,11 @@ const roles = [
 ];
 
 const skillGroups = [
+  { name: "Frontend development", items: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Responsive design", "Git"] },
   { name: "Platforms", items: ["Windows 10/11", "macOS", "iOS", "iPadOS"] },
   { name: "Support", items: ["Incident management", "Root cause analysis", "Case ownership", "Escalation management", "Knowledge documentation"] },
-  { name: "Tools", items: ["Salesforce", "Microsoft 365", "Teams", "Slack", "Git", "TeamViewer"] },
+  { name: "Tools", items: ["Salesforce", "ServiceNow", "Microsoft 365", "Teams", "Slack", "Git", "TeamViewer"] },
   { name: "Networking & identity", items: ["TCP/IP", "DNS", "DHCP", "Wi-Fi diagnostics", "MFA", "Authentication", "Account recovery"] },
-];
-
-const developmentAreas = [
-  {
-    name: "Front-end foundations",
-    description: "Building semantic, responsive pages with HTML and CSS, with attention to layout, accessibility, and clear visual hierarchy.",
-    tools: ["HTML", "CSS", "Responsive design", "Accessibility"],
-  },
-  {
-    name: "React interfaces",
-    description: "Creating reusable UI components and interactive experiences with React, JavaScript, and browser APIs.",
-    tools: ["React", "JavaScript", "Components", "State"],
-  },
-  {
-    name: "Workflow & delivery",
-    description: "Using Git and developer tools to iterate on code, troubleshoot issues, and keep projects organized.",
-    tools: ["Git", "GitHub", "Debugging", "Chrome DevTools"],
-  },
 ];
 
 function Header() {
@@ -57,7 +40,7 @@ function Header() {
       <span className="site-name">Darren Cooper Jr.</span>
       <nav>
         <a href="#experience">Experience</a>
-        <a href="#development">Development</a>
+        <a href="#projects">Projects</a>
         <a href="#skills">Skills</a>
         <a href="#education">Education</a>
         <a href="#contact">Contact</a>
@@ -103,26 +86,6 @@ function Experience() {
   );
 }
 
-function Development() {
-  return (
-    <section id="development" className="shell section development">
-      <p className="label">Development</p>
-      <h2>Learning and building for the web.</h2>
-      <div className="development-grid">
-        {developmentAreas.map((area) => (
-          <article key={area.name}>
-            <h3>{area.name}</h3>
-            <p>{area.description}</p>
-            <div className="development-tools">
-              {area.tools.map((tool) => <span key={tool}>{tool}</span>)}
-            </div>
-          </article>
-        ))}
-      </div>
-    </section>
-  );
-}
-
 function Skills() {
   return (
     <section id="skills" className="skills">
@@ -142,6 +105,42 @@ function Skills() {
   );
 }
 
+function Projects() {
+  return (
+    <section id="projects" className="projects">
+      <div className="shell section">
+        <p className="label">Selected project</p>
+        <h2>Frontend work with a product mindset.</h2>
+        <article className="project-card">
+          <div className="project-overview">
+            <p className="project-type">WEB DESIGN + FRONTEND DEVELOPMENT</p>
+            <h3>Velora Canary</h3>
+            <p className="project-subtitle">Luxe Body &amp; Wellness Concierge</p>
+            <p>A responsive wellness-service website designed and built as a full product experience — from the public marketing pages to consultation flows, service discovery, and account-oriented screens.</p>
+            <a href="https://velora-canary.vercel.app/" target="_blank" rel="noreferrer">View live site <span aria-hidden="true">↗</span></a>
+          </div>
+          <div className="project-details">
+            <div>
+              <p className="detail-label">What I built</p>
+              <ul>
+                <li>Responsive, accessible multi-page interface</li>
+                <li>Service catalog, consultation flow, and FAQ experience</li>
+                <li>Account, portal, and secure-entry UI foundations</li>
+              </ul>
+            </div>
+            <div>
+              <p className="detail-label">Stack</p>
+              <div className="project-stack">
+                <span>Next.js</span><span>React</span><span>TypeScript</span><span>Tailwind CSS</span><span>Supabase</span><span>Vercel</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  );
+}
+
 function Contact() {
   function handleSubmit(event) {
     event.preventDefault();
@@ -152,7 +151,6 @@ function Contact() {
     const subject = encodeURIComponent(`Portfolio message from ${name}`);
     const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`);
 
-    // Replace this address with the email where you want inquiries sent.
     window.location.href = `mailto:dncrjr@gmail.com?subject=${subject}&body=${body}`;
   }
 
@@ -190,9 +188,9 @@ function App() {
       <Header />
       <main id="top">
         <section className="shell hero">
-          <p className="label">Technical Support Specialist · Cybersecurity Student</p>
+          <p className="label">Frontend Developer · Technical Support Specialist</p>
           <h1>Darren Cooper Jr.</h1>
-          <p className="summary">Tier 2 technical support specialist and Cybersecurity &amp; Information Assurance student with 3+ years of experience supporting Apple and Intuit customers. I troubleshoot operating systems, SaaS applications, authentication, networking, and account-access issues — and communicate solutions clearly to people at every technical level.</p>
+          <p className="summary">Frontend developer and Tier 2 technical support specialist with 3+ years of experience supporting Apple and Intuit customers. I build responsive web experiences with React and Next.js, and I troubleshoot operating systems, SaaS applications, authentication, networking, and account-access issues.</p>
           <div className="quick">
             <div><strong>3+ years</strong><span>Remote support experience</span></div>
             <div><strong>90%+</strong><span>Customer satisfaction</span></div>
@@ -200,12 +198,12 @@ function App() {
           </div>
         </section>
         <Experience />
-        <Development />
+        <Projects />
         <Skills />
         <section id="education" className="shell education">
           <div>
             <p className="label">Education</p>
-            <h2>Cybersecurity & Information Assurance Student</h2>
+            <h2>Cybersecurity & Information Assurance</h2>
             <p>Bachelor of Science, in progress<br />Western Governors University · Millcreek, UT</p>
           </div>
           <div className="focus">
@@ -215,7 +213,7 @@ function App() {
         </section>
         <Contact />
       </main>
-      <footer className="shell">© 2026 Darren Cooper Jr. <span>Technical Support · Cybersecurity · Customer Service</span></footer>
+      <footer className="shell">© 2026 Darren Cooper Jr. <span>Frontend Development · Technical Support · Cybersecurity</span></footer>
     </>
   );
 }
