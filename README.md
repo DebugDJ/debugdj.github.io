@@ -1,6 +1,6 @@
 # debugdj.github.io
 
-Personal portfolio of **Darren Cooper Jr.**: Frontend Developer, Technical Support Specialist, and Cybersecurity student.
+My personal portfolio: Frontend Developer, Technical Support Specialist, and Software Engineering student.
 
 **Live site:** https://debugdj.github.io/
 
@@ -156,7 +156,7 @@ GitHub Pages serves the root of `main`. Push to `main` and the site rebuilds in 
 | `ad6b1dc` | 2026-07-24 | Split into components | Added `Header`, an expandable `Experience` accordion (`useState`), and a `Skills` grid |
 | `b28db86` | 2026-07-24 | Add contact form | New `Contact` component with a submitted / thank-you state |
 | `55b1b38` | 2026-07-25 | Reconstructed contact form | Switched submission to a pre-filled `mailto:` draft |
-| `6c51e2e` | 2026-09-25 | Expand development experience | Added a web development section; clarified the cybersecurity focus |
+| `6c51e2e` | 2026-09-25 | Expand development experience | Added a web development section; clarified the software engineering focus |
 | `4756056` | 2026-09-25 | Merge PR #1 | Merged the development-experience update |
 | `1cd175a` | 2026-11-08 | Showcase frontend project | Added Velora Canary as the featured project; updated headline and metadata for frontend roles |
 | `9e440e7` | 2026-11-29 | Interactive one-page redesign | Rebuilt as a component-based React page with `htm` and no build step. Added sticky nav with an active-section indicator, Build/Troubleshoot hero console, CSS-drawn Velora previews, tabbed skills, expandable timeline, education diagram, a validated contact form with the address kept off the page, reduced-motion support, and layouts down to 320px |
