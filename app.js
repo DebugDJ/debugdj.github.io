@@ -57,7 +57,7 @@ const NAV_ITEMS = [
 const SECTION_IDS = ["top", ...NAV_ITEMS.map((item) => item.id)];
 
 const HERO_FACTS = [
-  { label: "Now", value: "B.S. Cybersecurity, WGU (in progress)" },
+  { label: "Now", value: "B.S. Software Engineering, WGU (in progress)" },
   { label: "2022 – 2024", value: "AppleCare Tier 2 Advisor, Apple" },
   { label: "2021 – 2022", value: "TurboTax Product Support Expert, Intuit" },
 ];
@@ -71,7 +71,7 @@ const VIEWPORTS = [
 const CASE_STEPS = [
   { label: "Verify identity and account status", note: "verified" },
   { label: "Check MFA and trusted devices", note: "old phone still trusted" },
-  { label: "Review recent security changes", note: "reset 2 days ago" },
+  { label: "Review recent account changes", note: "reset 2 days ago" },
   { label: "Remove stale device, sign in again", note: "session refreshed" },
   { label: "Confirm sync, document root cause", note: "notes filed" },
 ];
@@ -136,22 +136,22 @@ const SKILL_GROUPS = [
     ],
   },
   {
-    id: "security",
-    label: "Security & Networking",
+    id: "engineering",
+    label: "Systems & Engineering",
     accent: "coral",
-    title: "The fundamentals behind sign-in, access, and connectivity.",
+    title: "The systems thinking behind reliable software.",
     summary:
-      "Identity and access issues were a daily part of my AppleCare work. My cybersecurity degree adds the networking and security theory behind them.",
-    proof: "B.S. Cybersecurity & Information Assurance (WGU) · AppleCare",
+      "My AppleCare work built a practical debugging foundation. The Software Engineering track at WGU is strengthening the programming and systems knowledge behind the products I build.",
+    proof: "B.S. Software Engineering (WGU) · AppleCare",
     items: [
+      { name: "JavaScript", note: "Modern language features, browser APIs, and application logic" },
+      { name: "Python", note: "Programming fundamentals through coursework" },
+      { name: "Debugging", note: "Isolating symptoms, reproducing issues, and documenting findings" },
       { name: "TCP/IP", note: "How traffic moves, and where it gets stuck" },
-      { name: "DNS", note: "Name resolution and lookup failures" },
-      { name: "DHCP", note: "Address assignment and lease problems" },
-      { name: "Wi-Fi diagnostics", note: "Separating device issues from network issues" },
-      { name: "MFA", note: "Trusted devices, verification codes, and lockouts" },
+      { name: "DNS & DHCP", note: "Name resolution and address-assignment problems" },
       { name: "Authentication", note: "Sign-in failures, sessions, and credentials" },
-      { name: "Account recovery", note: "Restoring access without weakening security" },
-      { name: "Python", note: "Scripting fundamentals through coursework" },
+      { name: "MFA & account recovery", note: "Trusted devices, verification codes, and access restoration" },
+      { name: "Wi-Fi diagnostics", note: "Separating device issues from network issues" },
     ],
   },
 ];
@@ -194,23 +194,23 @@ const EXPERIENCE = [
 const DISCIPLINES = {
   frontend: { label: "Frontend", accent: "blue", icon: "code", x: 72, y: 62 },
   support: { label: "Support", accent: "mint", icon: "lifebuoy", x: 288, y: 62 },
-  security: { label: "Security", accent: "coral", icon: "shield", x: 180, y: 196 },
+  engineering: { label: "Engineering", accent: "coral", icon: "code", x: 180, y: 196 },
 };
 
 const CONNECTIONS = [
   {
-    id: "security-frontend",
-    from: "security",
+    id: "engineering-frontend",
+    from: "engineering",
     to: "frontend",
-    title: "Safer interfaces by default",
-    text: "Sign-in flows, input validation, and privacy-aware forms are frontend decisions. My coursework sharpens how I build them.",
+    title: "Software foundations behind clean interfaces",
+    text: "The Software Engineering track strengthens how I approach components, state, validation, and maintainable code.",
   },
   {
-    id: "security-support",
-    from: "security",
+    id: "engineering-support",
+    from: "engineering",
     to: "support",
-    title: "Identity problems, understood end to end",
-    text: "MFA, authentication, and account recovery were everyday AppleCare cases. Now I'm learning the systems underneath them.",
+    title: "Debugging from symptoms to systems",
+    text: "Support taught me to isolate problems from real user symptoms. Engineering coursework gives that process a stronger technical foundation.",
   },
   {
     id: "support-frontend",
@@ -560,7 +560,7 @@ function Hero() {
           </h1>
 
           <p className="hero-lead">
-            React, Next.js, and TypeScript on the frontend. Three years of technical support at Apple and Intuit behind it. I'm also earning a B.S. in Cybersecurity at WGU.
+            React, Next.js, and TypeScript on the frontend. Three years of technical support at Apple and Intuit behind it. I'm pursuing Software Engineering at WGU.
           </p>
 
           <div className="hero-actions">
@@ -930,7 +930,7 @@ function Skills() {
           label="Skills"
           titleId="skills-title"
           title="Three toolkits, one way of working."
-          intro="I build the interface, I know how it fails for real people, and I understand the security underneath it. Pick an area to see the details."
+          intro="I build the interface, I know how it fails for real people, and I bring a software-engineering mindset to the systems underneath it. Pick an area to see the details."
         />
 
         <div className="skills" data-reveal>
@@ -1072,20 +1072,20 @@ function Education() {
           index="04"
           label="Education & current focus"
           titleId="education-title"
-          title="Studying security, and putting it to work in everything I build."
-          intro="My degree isn't a separate track. It connects the frontend work I do now with the support work I came from."
+          title="Studying software engineering, and applying it in every project."
+          intro="My degree connects the frontend work I build today with the technical support experience I bring from real customer problems."
         />
 
         <div className="edu-grid">
           <article className="degree" data-reveal>
             <p className="degree-status"><span className="status-dot" aria-hidden="true"></span>In progress</p>
-            <h3 className="degree-title">B.S. Cybersecurity and Information Assurance</h3>
+            <h3 className="degree-title">B.S. Software Engineering</h3>
             <p className="degree-school">Western Governors University</p>
             <p className="degree-meta">Millcreek, UT</p>
             <div className="degree-focus">
               <p className="mini-label">Current focus</p>
               <p>
-                A security-first approach to identity, access, and customer data privacy, applied to troubleshooting and to the interfaces I build.
+                Strengthening programming and software-development foundations while building responsive, production-style frontend projects.
               </p>
             </div>
           </article>
@@ -1118,7 +1118,7 @@ function Education() {
 function ConnectionDiagram() {
   return html`
     <svg className="diagram" viewBox="0 0 360 260" role="img" aria-labelledby="diagram-title">
-      <title id="diagram-title">Frontend development, technical support, and security each connect to the other two.</title>
+      <title id="diagram-title">Frontend development, technical support, and software engineering each connect to the other two.</title>
       ${CONNECTIONS.map((connection) => {
         const a = DISCIPLINES[connection.from];
         const b = DISCIPLINES[connection.to];
@@ -1341,7 +1341,7 @@ function Footer() {
         <div className="footer-top">
           <div>
             <${Brand} />
-            <p className="footer-tagline">Frontend Developer and Technical Support Specialist. Cybersecurity student at WGU.</p>
+            <p className="footer-tagline">Frontend Developer and Technical Support Specialist. Software Engineering student at WGU.</p>
           </div>
 
           <nav aria-label="Elsewhere">
