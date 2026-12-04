@@ -38,7 +38,7 @@
   --ink-soft: #46516a;
   --ink-line: rgba(13, 22, 40, 0.12);
 
-  /* Accents: blue = frontend, mint = support, coral = security */
+  /* Accents: blue = frontend, mint = support, coral = engineering */
   --blue: #2563ff;
   --blue-hover: #1a50e6;
   --blue-text: #88aaff;
@@ -2297,8 +2297,8 @@ svg {
 }
 
 /* Hovering a connection card highlights its line in the diagram */
-.edu:has(.connect-item[data-edge="security-frontend"]:hover) .edge[data-edge="security-frontend"],
-.edu:has(.connect-item[data-edge="security-support"]:hover) .edge[data-edge="security-support"],
+.edu:has(.connect-item[data-edge="engineering-frontend"]:hover) .edge[data-edge="engineering-frontend"],
+.edu:has(.connect-item[data-edge="engineering-support"]:hover) .edge[data-edge="engineering-support"],
 .edu:has(.connect-item[data-edge="support-frontend"]:hover) .edge[data-edge="support-frontend"] {
   stroke: var(--text);
   stroke-width: 2.5;
