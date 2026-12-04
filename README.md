@@ -164,7 +164,7 @@ GitHub Pages serves the root of `main`. Push to `main` and the site rebuilds in 
 
 ## Credits
 
-Portfolio by **Darren Cooper Jr.** Content, career history, and the Velora Canary project are my own work.
+Portfolio by **DebugDJ** Content, career history, and the Velora Canary project are my own work.
 
 **AI assistance.** For the November 2026 redesign I used Claude (Anthropic) as an AI coding assistant. I set the requirements and design direction (sections, color palette, accessibility goals, and the no-build constraint for GitHub Pages), supplied the content, and directed each round of changes. Claude helped implement the components and styles, debug layout issues, and run QA across screen sizes and keyboard use. I reviewed the results and made the final calls, including the brand mark, the hero layout, and how the contact email is handled.
 
